@@ -1,0 +1,50 @@
+graph gateway {
+graph [rankdir=TB, bgcolor="white", pad="0.3", nodesep="0.4", ranksep="0.65", fontname="Arial", label="Gateway Supply | Logical topology | 17 wired links + 2 wireless associations", labelloc=t];
+node [shape=box, style="rounded,filled", fillcolor="#edf4fb", color="#55708b", fontname="Arial", fontsize=11];
+edge [fontname="Arial", fontsize=8, color="#667788"];
+subgraph cluster_HQ { label="HQ"; color="#ccd8e0";
+"HQ-R1" [label="HQ-R1"];
+"HQ-SW1" [label="HQ-SW1"];
+"HQ-SW2" [label="HQ-SW2"];
+"HQ-SALES1" [label="HQ-SALES1"];
+"HQ-IT1" [label="HQ-IT1"];
+"HQ-FIN1" [label="HQ-FIN1"];
+"HQ-GUEST1" [label="HQ-GUEST1"];
+"HQ-DNS1" [label="HQ-DNS1"];
+"HQ-APP1" [label="HQ-APP1"];
+"HQ-GUEST-AP1" [label="HQ-GUEST-AP1"];
+"HQ-GUEST-LAP1" [label="HQ-GUEST-LAP1"];
+}
+subgraph cluster_Warehouse { label="Warehouse"; color="#ccd8e0";
+"WH-R1" [label="WH-R1"];
+"WH-SW1" [label="WH-SW1"];
+"WH-OPS1" [label="WH-OPS1"];
+"WH-OPS2" [label="WH-OPS2"];
+"WH-GUEST1" [label="WH-GUEST1"];
+"WH-GUEST-AP1" [label="WH-GUEST-AP1"];
+"WH-GUEST-LAP1" [label="WH-GUEST-LAP1"];
+}
+subgraph cluster_External { label="External"; color="#ccd8e0";
+"ISP-R1" [label="ISP-R1"];
+"EXT-SRV1" [label="EXT-SRV1"];
+}
+"HQ-R1" -- "WH-R1" [label="GigabitEthernet0/1 / GigabitEthernet0/1"];
+"HQ-R1" -- "ISP-R1" [label="GigabitEthernet0/2 / GigabitEthernet0/0"];
+"ISP-R1" -- "EXT-SRV1" [label="GigabitEthernet0/1 / FastEthernet0"];
+"HQ-R1" -- "HQ-SW1" [label="GigabitEthernet0/0 / GigabitEthernet0/1"];
+"HQ-SW1" -- "HQ-SW2" [label="GigabitEthernet0/2 / GigabitEthernet0/1"];
+"WH-R1" -- "WH-SW1" [label="GigabitEthernet0/0 / GigabitEthernet0/1"];
+"HQ-SW1" -- "HQ-SALES1" [label="FastEthernet0/1 / FastEthernet0"];
+"HQ-SW1" -- "HQ-IT1" [label="FastEthernet0/2 / FastEthernet0"];
+"HQ-SW1" -- "HQ-DNS1" [label="FastEthernet0/3 / FastEthernet0"];
+"HQ-SW1" -- "HQ-APP1" [label="FastEthernet0/4 / FastEthernet0"];
+"HQ-SW2" -- "HQ-FIN1" [label="FastEthernet0/1 / FastEthernet0"];
+"HQ-SW2" -- "HQ-GUEST1" [label="FastEthernet0/2 / FastEthernet0"];
+"HQ-SW2" -- "HQ-GUEST-AP1" [label="FastEthernet0/3 / Ethernet 1"];
+"WH-SW1" -- "WH-OPS1" [label="FastEthernet0/1 / FastEthernet0"];
+"WH-SW1" -- "WH-OPS2" [label="FastEthernet0/2 / FastEthernet0"];
+"WH-SW1" -- "WH-GUEST1" [label="FastEthernet0/3 / FastEthernet0"];
+"WH-SW1" -- "WH-GUEST-AP1" [label="FastEthernet0/4 / Ethernet 1"];
+"HQ-GUEST-AP1" -- "HQ-GUEST-LAP1" [style=dashed,label="Wi-Fi"];
+"WH-GUEST-AP1" -- "WH-GUEST-LAP1" [style=dashed,label="Wi-Fi"];
+}

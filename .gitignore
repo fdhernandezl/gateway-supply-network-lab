@@ -1,0 +1,19 @@
+# Secret-bearing simulation files and raw extracts
+*.pkt
+!/packet-tracer/gateway-supply-demo.pkt
+*.pka
+*.pkz
+*.zip
+*.xml
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+private/
+raw/
+raw-evidence/
+*.bak
+.DS_Store
+Thumbs.db

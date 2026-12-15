@@ -1,0 +1,108 @@
+{
+  "source": "gateway-supply-current(5).pkt",
+  "sha256": "d2e3b684484936547108f47504f8381c96db67237edb4c90f1f8067bcc080686",
+  "version": "9.0.0.0810",
+  "scope": "Read-only static checks, not runtime tests",
+  "checks": [
+    {
+      "check": "Authenticated Twofish-EAX decode and decompressed size",
+      "result": "PASS"
+    },
+    {
+      "check": "Packet Tracer version 9.0.0.0810",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1 normalized sanitized command equality",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1 normalized sanitized command equality",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1 normalized sanitized command equality",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2 normalized sanitized command equality",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1 normalized sanitized command equality",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1 normalized sanitized command equality",
+      "result": "PASS"
+    },
+    {
+      "check": "Six DHCP pools with gateway.test",
+      "result": "PASS"
+    },
+    {
+      "check": "Four inactive ACL names absent",
+      "result": "PASS"
+    },
+    {
+      "check": "Nine inbound ACL attachments",
+      "result": "PASS"
+    },
+    {
+      "check": "17 saved wired links match documented endpoints and cable types",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-DNS1 DNS service and A records",
+      "result": "PASS"
+    },
+    {
+      "check": "EXT-SRV1 DNS service and A records",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-APP1 HTTP enabled",
+      "result": "PASS"
+    },
+    {
+      "check": "EXT-SRV1 HTTP enabled",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-GUEST-AP1 LAN address/mask and DHCP disabled",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-GUEST-AP1 LAN address/mask and DHCP disabled",
+      "result": "PASS"
+    },
+    {
+      "check": "No NTP clients in IOS and three server NTP services disabled",
+      "result": "PASS"
+    }
+  ]
+}

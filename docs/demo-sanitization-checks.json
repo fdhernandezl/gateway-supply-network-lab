@@ -1,0 +1,114 @@
+{
+  "source_sha256": "d2e3b684484936547108f47504f8381c96db67237edb4c90f1f8067bcc080686",
+  "demo_sha256": "9d177539a9ecbccf9f4abc8b2c449bef3da2c618cf2c23f0fed28f8e23bc2543",
+  "version": "9.0.0.0810",
+  "scope": "Static inspection and re-encoding only; GUI open/save and runtime validation pending. Not a guarantee of absence of all possible opaque secrets.",
+  "changes": {
+    "IOS credential lines removed": 26,
+    "VTY SSH transport disabled": 22,
+    "RSA fields cleared": 25,
+    "application credential fields cleared": 43,
+    "inactive FTP accounts removed": 3,
+    "wireless authentication records changed to open": 6,
+    "wireless key fields cleared": 6,
+    "AP HTTP administration disabled": 2,
+    "command history entries removed": 1491,
+    "recent paths removed": 5,
+    "multiuser peer entries removed": 1,
+    "profile/path metadata cleared": 3
+  },
+  "checks": [
+    {
+      "check": "Original unique IOS hashes, RSA values, AP passwords and Wi-Fi keys absent from decoded document",
+      "result": "PASS"
+    },
+    {
+      "check": "Original secret values absent from decoded script data stores",
+      "result": "PASS"
+    },
+    {
+      "check": "No populated credential fields in inspected XML tags",
+      "result": "PASS"
+    },
+    {
+      "check": "No original command history or recent local file paths",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1 saved IOS commands unchanged except credentials and VTY transport",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1 saved IOS commands unchanged except credentials and VTY transport",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1 saved IOS commands unchanged except credentials and VTY transport",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2 saved IOS commands unchanged except credentials and VTY transport",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1 saved IOS commands unchanged except credentials and VTY transport",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1 saved IOS commands unchanged except credentials and VTY transport",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1 running/startup equality",
+      "result": "PASS"
+    },
+    {
+      "check": "Three saved switch flash configuration copies sanitized consistently",
+      "result": "PASS"
+    },
+    {
+      "check": "Saved topology and all 17 wired links unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "DNS, DHCP and NTP service records unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "Two APs configured open with HTTP admin disabled; matching laptop current profiles open",
+      "result": "PASS"
+    },
+    {
+      "check": "Re-encoded container authenticates and decompresses to exact sanitized XML",
+      "result": "PASS"
+    },
+    {
+      "check": "XML reparses and retains Packet Tracer version",
+      "result": "PASS"
+    },
+    {
+      "check": "Original input unchanged",
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-14",
+  "scope": "Updated text configuration references only; not final binary or live acceptance",
+  "checks": [
+    {
+      "check": "HQ-SALES: expected DNS and one suffix",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-FINANCE: expected DNS and one suffix",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-IT: expected DNS and one suffix",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-GUEST: expected DNS and one suffix",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-OPERATIONS: expected DNS and one suffix",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-GUEST: expected DNS and one suffix",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: HQ-GUEST-IN removed and unreferenced",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: HQ-SALES-IN removed and unreferenced",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: HQ-FINANCE-IN removed and unreferenced",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: all retained ACL definitions identical to historical export",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: attachment statements unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: all ACL references resolve",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: no unplanned configuration delta",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-R1: all login lines contain only placeholders",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1: all retained ACL definitions identical to historical export",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1: attachment statements unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1: all ACL references resolve",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1: no unplanned configuration delta",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW1: all login lines contain only placeholders",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2: all retained ACL definitions identical to historical export",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2: attachment statements unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2: all ACL references resolve",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2: no unplanned configuration delta",
+      "result": "PASS"
+    },
+    {
+      "check": "HQ-SW2: all login lines contain only placeholders",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1: all retained ACL definitions identical to historical export",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1: attachment statements unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1: all ACL references resolve",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1: no unplanned configuration delta",
+      "result": "PASS"
+    },
+    {
+      "check": "ISP-R1: all login lines contain only placeholders",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1: WH-GUEST-IN removed and unreferenced",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1: all retained ACL definitions identical to historical export",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1: attachment statements unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1: all ACL references resolve",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1: no unplanned configuration delta",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-R1: all login lines contain only placeholders",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1: all retained ACL definitions identical to historical export",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1: attachment statements unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1: all ACL references resolve",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1: no unplanned configuration delta",
+      "result": "PASS"
+    },
+    {
+      "check": "WH-SW1: all login lines contain only placeholders",
+      "result": "PASS"
+    },
+    {
+      "check": "Nine active routed data ACL attachments",
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+id,record_date,source,target,observed,result,evidence_note
+R01,2026-12-07,WH-OPS1,http://inventory.gateway.test,Inventory page loads,Pass (reported),Post-reopen record
+R02,2026-12-07,WH-OPS1,http://www.external.test,External page loads,Pass (reported),Post-reopen record
+R03,2026-12-07,HQ-GUEST-LAP1,http://www.external.test,External page loads,Pass (reported),Post-reopen record
+R04,2026-12-07,HQ-GUEST-LAP1,http://10.10.40.11,Direct inventory access blocked,Pass (reported),Post-reopen record
+R05,Implementation sessions,HQ IT client,Business device SSH,Authorized SSH succeeds,Pass (reported),Incremental; exact device coverage not retained
+R06,Implementation sessions,HQ Sales client,Business device SSH,Unauthorized SSH blocked,Pass (reported),Incremental; exact target not retained
+R07,2026-12-11,Internal client (name not retained),Inventory DNS/HTTP,Hostname fails with DNS off; direct IP works; hostname recovers after DNS on,Pass (reported),C01-dns-service-outage.md
+R08,2026-12-11,Warehouse client,HQ inventory and OSPF,Hostname fails with WAN down; link recovery restores inventory and FULL adjacency,Pass (reported),C02-intersite-link-failure.md
+R09,2026-12-11,Unexpected PC / HQ-SALES1,HQ-SW1,Unexpected DHCP fails; switch reports violation; original client recovers,Pass (reported),C03-port-security-violation.md
+R10,2026-12-11,WH-OPS1,WH-OPERATIONS DHCP pool,Valid lease without DNS; hostname fails; direct IP works; correction and renewal restore operation,Pass (reported),C04-missing-dhcp-dns.md
+R11,2026-12-14,Selected lab checks,Saved working baseline,Operator confirms selected functional tests passed including after reopening,Pass (reported),Specific checks above; no additional count inferred
