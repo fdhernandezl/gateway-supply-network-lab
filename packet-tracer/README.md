@@ -24,6 +24,22 @@ The original working file remains private and unchanged. The demonstration file 
 5. Verify port security and permitted/denied application traffic using the original [validation worksheet](../tests/final-validation-checklist.csv). Confirm VTY remote access is unavailable by design in the demo; do not treat an SSH failure as proof that the IT-only access-class is sufficient.
 6. Save and reopen the disposable test copy, then repeat representative checks. Record the results. Publish the exact reviewed demo only if the tests pass; do not publish the re-saved copy unless its contents have been reviewed again.
 
+## Runtime validation results
+
+| Test | Result |
+|---|---|
+| Packet Tracer file opens successfully | PASS |
+| Devices and connections load correctly | PASS |
+| OSPF adjacency and remote routes | PASS |
+| DHCP lease renewal | PASS |
+| Internal inventory access | PASS |
+| Simulated external website access | PASS |
+| Guest wireless connectivity and restrictions | PASS |
+| SSH unavailable as intended | PASS |
+| Save, reopen and representative retests | PASS |
+
+Tests were performed using a disposable local copy of the sanitized demonstration. The published binary remains unchanged.
+
 ## Optional local-only security practice
 
 Use a separate private copy. From each business router/switch console, configure a new local administrator and enable secret, generate fresh RSA keys, and restore `transport input ssh` under the applicable VTY ranges (retaining `login local` and `access-class IT-SSH in`). The [configuration references](../configs/README.md) contain placeholders and original policy context. Verify IT access and denied non-IT access. For authenticated Wi-Fi, configure new local-only wireless passwords on the guest APs and corresponding laptop profiles. Restore AP administration locally through the device controls if needed. Never distribute the resulting credential-bearing copy.
