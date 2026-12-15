@@ -19,7 +19,7 @@ The latest `gateway-supply-current(5).pkt` was successfully decoded and reviewed
 | A05 | Documented extension | Two LAN-connected guest APs and two wireless laptops. |
 | A06 | Partial validation | Selected runtime tests and four alternate controlled exercises completed; the original full acceptance matrix and F01-F06 are not verified. |
 | A07 | Publication restriction | Private binary and raw extraction are excluded; no private secrets or keys in text references. |
-| A08 | Resolved for reviewed scope | Final running/startup, normalized IOS commands, wired links and selected server/AP settings verified. Wireless authentication details, complete GUI settings and runtime behavior were not independently retested. |
+| A08 | Resolved for reviewed scope | Final running/startup, normalized IOS commands, wired links and selected server/AP settings verified. Wireless authentication details, selected GUI loading, wireless association and runtime behavior tests were successfully completed using a disposable local copy of the demonstration file.
 
 NTP is not claimed: the final saved IOS configuration has no NTP client setup and all three server NTP services are disabled.
 
