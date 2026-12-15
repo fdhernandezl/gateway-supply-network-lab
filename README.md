@@ -12,7 +12,7 @@ I built this lab in Cisco Packet Tracer to practice designing, securing, and tro
 
 I implemented the network, tested selected permitted and denied flows, saved the configuration, and repeated selected tests after reopening the Packet Tracer file. I also introduced and resolved four controlled faults: a DNS service outage, an intersite link failure, a switch port-security violation, and a missing DHCP DNS setting.
 
-The documentation includes the earlier saved-state audit and my subsequent configuration cleanup. I compared the updated configuration references with the final `.pkt`: all six sanitized IOS command sets match, all running/startup configurations match, and the DHCP and ACL cleanup is saved. The original working simulation is not distributed. A separate credential-stripped [demonstration file](packet-tracer/gateway-supply-demo.pkt) is included in this release candidate; it has passed static inspection but must be opened and tested before publication. SSH and AP administration are disabled and guest Wi-Fi is open in the demonstration copy only. The complete original acceptance matrix and six planned fault exercises are not claimed as completed.
+The documentation includes the earlier saved-state audit and my subsequent configuration cleanup. I compared the updated configuration references with the final `.pkt`: all six sanitized IOS command sets match, all running/startup configurations match, and the DHCP and ACL cleanup is saved. The original working simulation is not distributed. A separate credential-stripped [demonstration file](packet-tracer/gateway-supply-demo.pkt) is included in this release and has passed static inspection and selected local runtime tests. SSH and AP administration are disabled, and guest Wi-Fi is open in the demonstration copy only. The complete original acceptance matrix and six planned fault exercises are not claimed as completed.
 
 ## Technologies and skills
 
@@ -54,7 +54,7 @@ These are operator-reported results from my original secured lab sessions, not r
 
 ## Opening the demonstration
 
-Use Cisco Packet Tracer 9.0.0.0810 or a compatible version. Open a disposable copy of `packet-tracer/gateway-supply-demo.pkt`. Follow the [demo validation checklist](packet-tracer/README.md) before publication; container integrity has been checked, but GUI loading and network operation have not yet been confirmed. To practice authenticated SSH or wireless security, configure fresh credentials on a separate local-only copy.
+Use Cisco Packet Tracer 9.0.0.0810 or a compatible version. Open a disposable copy of `packet-tracer/gateway-supply-demo.pkt`. The demonstration file passed static inspection and selected local runtime validation. Refer to the [demo validation checklist](packet-tracer/README.md) to reproduce the tests. To practice authenticated SSH or wireless security, configure fresh credentials on a separate local-only copy.
 
 ## Rebuilding the lab
 

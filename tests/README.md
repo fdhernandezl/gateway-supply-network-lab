@@ -10,4 +10,4 @@ The V01-V22 worksheet is not a recovered copy of the original T01-T22 acceptance
 
 ## Demonstration validation
 
-The historical test observations apply to the secured original. The modified demo has a separate pending [local validation checklist](../packet-tracer/README.md). No new runtime PASS is claimed for it.
+The historical test observations apply to the original secured lab. The sanitized demonstration was validated separately using selected functional tests in Packet Tracer. The demonstration results and reproduction procedures are documented in the [demo validation checklist](../packet-tracer/README.md). These results do not imply completion of the full original acceptance matrix.

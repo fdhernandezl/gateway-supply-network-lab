@@ -2,11 +2,11 @@
 
 ## Files and scope
 
-- `gateway-supply-demo.pkt`: credential-stripped release candidate, Packet Tracer 9.0.0.0810.
+- `gateway-supply-demo.pkt`: credential-stripped demonstration file, Packet Tracer 9.0.0.0810.
 - SHA-256: `9d177539a9ecbccf9f4abc8b2c449bef3da2c618cf2c23f0fed28f8e23bc2543`.
 - [Static sanitization report](../docs/demo-sanitization-checks.json): 23 grouped checks passed.
 
-The original working file remains private and unchanged. The candidate has been re-encoded, authenticated, decompressed and parsed successfully, but it has not been opened in the Packet Tracer application. Static inspection is not a runtime test or a guarantee about all undocumented container fields.
+The original working file remains private and unchanged. The demonstration file was successfully re-encoded, authenticated, decompressed and parsed. I also opened a disposable copy in Packet Tracer and performed selected runtime validation. These checks support the functionality of the demonstration but do not constitute exhaustive testing or a guarantee about all undocumented container fields.
 
 ## Intentional differences from the secured lab
 
@@ -15,7 +15,7 @@ The original working file remains private and unchanged. The candidate has been 
 - Inactive FTP accounts, stored cellular credentials, multiuser password and command history removed; recent-file paths and selected profile metadata cleared.
 - VLANs, trunks, IP addressing, DHCP, DNS, OSPF, NAT/PAT, data ACLs, port-security configuration, simulated MAC bindings and wired topology retained. These statements describe saved records, not proven runtime behavior.
 
-## Publication gate (all pending)
+## Runtime validation and reproduction procedure
 
 1. Keep the exact downloaded demo unchanged. Make a disposable local copy for testing. Open it in Packet Tracer 9.0.0.0810 and confirm the workspace loads without warnings or missing devices. Wait for spanning-tree and OSPF convergence.
 2. On the router consoles, confirm `show ip ospf neighbor` reports FULL and `show ip route` contains the remote networks. Check all required interfaces and trunks.

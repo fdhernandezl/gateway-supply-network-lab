@@ -1,6 +1,6 @@
 # Release status | December 14, 2026
 
-**Release candidate 1.1 (documentation plus demonstration binary).** Network implementation and selected runtime validation are operator-reported complete, including four controlled troubleshooting exercises and selected post-reopen tests. The original lab and documentation are complete for the stated scope. Publication of the new demonstration file is gated on a local Packet Tracer open/retest.
+**Portfolio release v1.1.0 (documentation plus demonstration binary).** Network implementation and selected runtime validation are complete for the stated scope, including four controlled troubleshooting exercises and selected post-reopen tests on the original secured lab. The sanitized demonstration file has also passed static inspection and selected local Packet Tracer runtime tests. This release includes the project documentation, sanitized configuration references and the reviewed demonstration binary.
 
 - Historical source: December 6 audit of `gateway-supply-current(2).pkt`, 62 static checks recorded as PASS.
 - Later changes: DHCP domain suffix `gateway.test` in six pools; four inactive ACLs removed. Verified in the final binary and publication references.
